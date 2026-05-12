@@ -1,0 +1,10 @@
+{
+  "defaultVault": "MyVault",
+  "allowedVaults": ["MyVault", "AnotherVault"],
+  "vaultPaths": {
+    "MyVault": "C:/path/to/MyVault",
+    "AnotherVault": "C:/path/to/AnotherVault"
+  },
+  "obsidianCliPath": "obsidian",
+  "timeoutMs": 10000
+}
